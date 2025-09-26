@@ -25,7 +25,7 @@ export default function Header({ isDarkMode, toggleTheme }: { isDarkMode: boolea
                 </div>
 
                 {/* Center nav icons (hidden on small, flex on md+) */}
-                <div className={`hidden md:flex items-center space-x-6 px-3 py-1 rounded-md shadow-sm ${isDarkMode ? "bg-gray-800" : "bg-gray-100"}`}>
+                <div className={`hidden lg:flex items-center space-x-6 px-3 py-1 rounded-md shadow-sm ${isDarkMode ? "bg-gray-800" : "bg-gray-100"}`}>
                     <button className="p-2 rounded-md transition bg-white">
                         <Home className="w-4 h-4 text-gray-800" />
                     </button>

@@ -31,7 +31,7 @@ export default function Page() {
               </button>
             </div>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
             {generateTools.map((tool, i) => <ToolCard key={i} tool={tool} isDarkMode={isDarkMode} />)}
           </div>
         </section>

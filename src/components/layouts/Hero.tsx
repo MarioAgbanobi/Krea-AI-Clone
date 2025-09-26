@@ -75,19 +75,19 @@ export default function Hero({ isDarkMode }: { isDarkMode: boolean }) {
                 <div className="relative z-10 h-full p-8 flex flex-col justify-between">
                   
                   <div className="pt-4">
-                    <h1 className={`text-6xl text-center md:text-8xl font-bold ${slide.textColor} leading-tight drop-shadow-lg`}>
+                    <h1 className={`text-6xl text-center md:text-6xl lg:text-8xl font-bold ${slide.textColor} leading-tight drop-shadow-lg`}>
                       {slide.heading}
                     </h1>
                   </div>
 
                   {/* Bottom content */}
-                  <div className="flex justify-between items-end">
+                  <div className="flex flex-col sm:flex-row justify-between items-end">
                     
                     <div className="max-w-md">
                       <h2 className={`text-2xl font-semibold ${slide.textColor} mb-2 drop-shadow-md`}>
                         {slide.subheading}
                       </h2>
-                      <p className={`text-sm ${slide.textColor} opacity-90 leading-relaxed mb-4 drop-shadow-sm`}>
+                      <p className={`text-sm md:text-[1.1rem] ${slide.textColor} opacity-90 leading-relaxed mb-4 drop-shadow-sm`}>
                         {slide.description}
                       </p>
                     </div>
